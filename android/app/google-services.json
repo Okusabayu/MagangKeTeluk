@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048215766485",
+    "project_id": "magangketelukyok",
+    "storage_bucket": "magangketelukyok.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048215766485:android:50ac95355885093b81a95c",
+        "android_client_info": {
+          "package_name": "com.magangketeluk.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZG73vFSz8RsGplX1qeTayiZsA5Iu_bZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
